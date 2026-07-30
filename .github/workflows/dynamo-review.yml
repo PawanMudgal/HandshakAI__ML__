@@ -22,4 +22,3 @@ concurrency:
 jobs:
   review:
     uses: handshake-project-dynamo/handshake-orchestration-tb2/.github/workflows/dynamo-review.yml@main
-    secrets: inherit
