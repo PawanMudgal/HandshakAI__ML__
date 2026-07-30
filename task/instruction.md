@@ -1,17 +1,11 @@
-<!--
-  This file is the PROMPT handed verbatim to the model that will attempt your task.
-  Replace everything in this comment with your task instruction, then delete the comment.
+You are provided with a dataset located at `/app/data/train.csv` containing feature columns and a target label column named `target`.
 
-  Guidelines:
-  - Write it yourself, as a domain expert. Do NOT generate it with an LLM.
-  - It's a prompt, not a document — no title, no section headers, no excessive Markdown.
-  - Write it the way you'd brief a skilled colleague.
-  - Use absolute paths (e.g. /app/output.txt), never relative paths.
-  - Be explicit about every expected output file and its exact format/schema.
-  - Include everything the agent needs to solve the task — and nothing more (don't
-    hint at or reveal your solution).
-  - Keep it concise (<= 1500 tokens). State the goal and required outputs; skip
-    backstory, roleplay, and filler.
--->
+Your goal is to build, train, and evaluate a machine learning classification model using Python (such as scikit-learn) to predict the `target` column.
 
-Replace this file with your task instruction.
+Requirements:
+1. Load and preprocess the data from `/app/data/train.csv`.
+2. Train a classification model.
+3. Generate predictions or evaluation metrics and save them as a JSON file at absolute path `/app/output.json`.
+4. The output JSON must contain the following keys:
+   - `"status": "success"`
+   - `"accuracy": <float value of model accuracy>`
